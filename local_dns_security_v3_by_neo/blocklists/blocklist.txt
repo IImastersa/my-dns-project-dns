@@ -1,0 +1,8 @@
+# Local DNS Security V3 — by Neo
+# Local starter blocklist. Run update-blocklists.ps1 for a larger maintained list.
+doubleclick.net
+googleadservices.com
+googlesyndication.com
+adservice.google.com
+adsrvr.org
+scorecardresearch.com

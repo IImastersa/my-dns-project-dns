@@ -1,0 +1,3 @@
+# Local DNS Security V3 — by Neo
+# Add domains here that must never be blocked.
+# example.com

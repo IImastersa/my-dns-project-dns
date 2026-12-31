@@ -1,0 +1,27 @@
+{
+  "BindHost": "127.0.0.1",
+  "Port": 53,
+  "TcpEnabled": true,
+  "TcpTimeoutSeconds": 4,
+  "UpstreamTimeoutSeconds": 4,
+  "MaxUdpPacketSize": 1232,
+  "MaxTcpPacketSize": 65535,
+  "CacheMaxEntries": 2048,
+  "CacheMaxTtlSeconds": 300,
+  "RateLimitPerSecond": 40,
+  "AllowedClients": ["127.0.0.1", "::1"],
+  "BlocklistFiles": ["blocklists/blocklist.txt"],
+  "AllowlistFiles": ["blocklists/allowlist.txt"],
+  "Upstreams": [
+    {"Host": "1.1.1.1", "Port": 853, "TlsName": "cloudflare-dns.com"},
+    {"Host": "1.0.0.1", "Port": 853, "TlsName": "cloudflare-dns.com"}
+  ],
+  "LocalRecords": [
+    {"Name": "home.test", "Type": "A", "Value": "127.0.0.1", "Ttl": 60},
+    {"Name": "www.home.test", "Type": "A", "Value": "127.0.0.1", "Ttl": 60},
+    {"Name": "api.home.test", "Type": "A", "Value": "127.0.0.1", "Ttl": 60}
+  ],
+  "LogFile": "logs/security-dns.log",
+  "LogMaxBytes": 2097152,
+  "LogBackups": 5
+}
